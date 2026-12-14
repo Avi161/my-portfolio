@@ -18,7 +18,7 @@ Deployed on **Vercel (Hobby plan)**. Domains: `avigya.vercel.app`, `www.avigyapa
 - **Private** posts live in a separate PRIVATE repo (`Avi161/my-portfolio-private`, override via `PRIVATE_REPO` env): `posts.json` at the repo root, images under `images/blog/<slug>/`. They never enter the public repo or the JS bundle; `/blog` and `/blog/:slug` fetch them at runtime (`GET /api/posts?private=1`) only when an admin session cookie exists, and their images are served by `api/image.js` (`/api/image?p=<slug>/<file>`, session-cookie auth). Logged-out visitors get the normal 404. Slugs are unique across BOTH repos. Toggling visibility moves the post + image binaries between repos server-side (two commits, target repo first) and rewrites img srcs between `/images/blog/...` and `/api/image?p=...`. Private publishes are live instantly (no Vercel deploy involved); public ones still redeploy.
 - `content` is an HTML string rendered via `dangerouslySetInnerHTML` in `src/pages/BlogPostPage.js`. No `<script>` execution — use pure HTML/CSS (e.g. `<details>` for collapsibles, the radio-`:checked` hack for toggles).
 - Post-specific styling goes in `src/App.css` scoped under `.blog-post-content`.
-- Routes (`src/App.js`): `/`, `/blog`, `/blog/:slug`, `/projects`, `/admin` (lazy-loaded). BrowserRouter, so URLs have **no `#`** (SPA fallback via `vercel.json` rewrite).
+- Routes (`src/App.js`): `/`, `/blog`, `/blog/:slug`, `/contact`, `/admin` (lazy-loaded). BrowserRouter, so URLs have **no `#`** (SPA fallback via `vercel.json` rewrite).
 
 ## Blog admin (/admin)
 - Password-protected CMS at `/admin` (not linked in nav). Backend: `api/login.js` + `api/posts.js` (Vercel serverless, zero npm deps); helpers in `api/_lib/`. Frontend: `src/pages/admin/` (TipTap v3 editor).
