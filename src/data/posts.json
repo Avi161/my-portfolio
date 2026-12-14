@@ -1,14 +1,5 @@
 [
   {
-    "slug": "llmteacher",
-    "title": "Make LLMs Better Explainers",
-    "date": "2026-09-19",
-    "summary": "",
-    "content": "<img src=\"/images/blog/llmteacher/llmteacher-1-633e3036.jpg\"><p>I had trouble understanding when LLM chatbots tried to explain concepts. It felt like they explained everything, but something was always missing when I read it. By contrast, when I read books to study the same material, I understand it much faster, and the books usually use fewer words to explain the same ideas.</p><p>The main reasons I found were: not understanding my prerequisites, skipping the logical flow from one sentence to the next, not giving concise definitions, and not providing an intuitive example.</p><p>This is a short prompt I created to make explanations better. I keep it in the instruction section of each project I create so I don't have to repeat the same instruction.</p><p>Prompt (this one is specifically for math classes but, with slight modifications, can be used for any explaination):</p><pre><code>Always explain from first principles, making sure that I am on the same page as you. When explaining, imagine that you are Richard Feynman; use his approach to explanation -&gt; explain complex concepts by breaking them down into fundamental, basic principles and describing them using plain language without relying on technical jargon. \n\nSecondly, give simple, relatable, and accurate examples so that I can understand the idea intuitively as well.\n\nStructure of answers when I am asking you a question about understanding:\n\n1. Make sure that I have sufficient prerequisites to understand whatever you will say next.\n2. Provide the definition + main concept in a very intuitive way\n3. Provide formal definition + rigorous proofs as necessary\n4. Give a simple example so that I can understand what this really does\n5. Connect back to why this is important and how this helps\n6. Provide me with a question that is 20-80% more difficult than the question in the examples you shared, but that I am capable of doing after a reasonable amount of thinking.\nPrioritize Professors' Lecture Notes -&gt; Book\n</code></pre><p></p><p></p><p></p><p></p><p></p><p></p><p></p>",
-    "category": "Personal",
-    "listed": false
-  },
-  {
     "slug": "we-need-a-better-approach-for-safety-evaluations",
     "title": "We Need a Better Approach for Safety Evaluations",
     "date": "2026-06-01",
